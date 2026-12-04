@@ -1,16 +1,23 @@
 {
   "current_status": "UP",
-  "last_checked": "2026-12-04T07:22:50.171Z",
+  "last_checked": "2026-12-04T16:18:13.502Z",
   "last_status_code": 200,
-  "last_latency_ms": 823,
-  "last_message": "Healthy - HTTP 200 in 823ms",
+  "last_latency_ms": 866,
+  "last_message": "Healthy - HTTP 200 in 866ms",
   "stats": {
-    "total_pings": 281,
-    "successful_pings": 278,
+    "total_pings": 282,
+    "successful_pings": 279,
     "failed_pings": 3,
     "skipped_quiet_hours": 82
   },
   "history": [
+    {
+      "timestamp": "2026-12-04T16:18:13.502Z",
+      "status": "UP",
+      "statusCode": 200,
+      "latencyMs": 866,
+      "message": "Healthy - HTTP 200 in 866ms"
+    },
     {
       "timestamp": "2026-12-04T07:22:50.171Z",
       "status": "UP",
@@ -353,13 +360,6 @@
       "statusCode": 200,
       "latencyMs": 790,
       "message": "Healthy - HTTP 200 in 790ms"
-    },
-    {
-      "timestamp": "2026-11-16T06:46:50.025Z",
-      "status": "UP",
-      "statusCode": 200,
-      "latencyMs": 761,
-      "message": "Healthy - HTTP 200 in 761ms"
     }
   ]
 }
