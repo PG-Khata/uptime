@@ -1,16 +1,23 @@
 {
-  "current_status": "SLEEPING",
-  "last_checked": "2027-01-01T22:27:27.443Z",
+  "current_status": "UP",
+  "last_checked": "2027-01-02T02:52:10.776Z",
   "last_status_code": 200,
-  "last_latency_ms": 815,
-  "last_message": "Quiet hours active (3:00 Asia/Kolkata). Ping skipped to allow server sleep.",
+  "last_latency_ms": 529,
+  "last_message": "Healthy - HTTP 200 in 529ms",
   "stats": {
-    "total_pings": 359,
-    "successful_pings": 356,
+    "total_pings": 360,
+    "successful_pings": 357,
     "failed_pings": 3,
     "skipped_quiet_hours": 98
   },
   "history": [
+    {
+      "timestamp": "2027-01-02T02:52:10.776Z",
+      "status": "UP",
+      "statusCode": 200,
+      "latencyMs": 529,
+      "message": "Healthy - HTTP 200 in 529ms"
+    },
     {
       "timestamp": "2027-01-01T22:27:27.443Z",
       "status": "SLEEPING",
@@ -353,13 +360,6 @@
       "statusCode": 200,
       "latencyMs": 537,
       "message": "Healthy - HTTP 200 in 537ms"
-    },
-    {
-      "timestamp": "2026-12-20T14:51:06.987Z",
-      "status": "UP",
-      "statusCode": 200,
-      "latencyMs": 390,
-      "message": "Healthy - HTTP 200 in 390ms"
     }
   ]
 }
